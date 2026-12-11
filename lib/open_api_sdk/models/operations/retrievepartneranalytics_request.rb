@@ -20,7 +20,7 @@ module OpenApiSDK
         field :end_, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'end', 'style': 'form', 'explode': true } }
         # Search the events by a custom metadata value. Only available for lead and sale events. Examples: `metadata['key']:'value'`
         field :query, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'query', 'style': 'form', 'explode': true } }
-        # The ID of the partner to create a link for. Will take precedence over `tenantId` if provided.
+        # The ID of the partner. Will take precedence over `tenantId` if provided.
         field :partner_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'partnerId', 'style': 'form', 'explode': true } }
         # The ID of the partner in your system. If both `partnerId` and `tenantId` are not provided, an error will be thrown.
         field :tenant_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'tenantId', 'style': 'form', 'explode': true } }
