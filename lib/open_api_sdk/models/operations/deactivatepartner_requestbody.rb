@@ -12,7 +12,7 @@ module OpenApiSDK
         extend T::Sig
         include Crystalline::MetadataFields
 
-        # The ID of the partner to create a link for. Will take precedence over `tenantId` if provided.
+        # The ID of the partner. Will take precedence over `tenantId` if provided.
         field :partner_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('partnerId') } }
         # The ID of the partner in your system. If both `partnerId` and `tenantId` are not provided, an error will be thrown.
         field :tenant_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('tenantId') } }
