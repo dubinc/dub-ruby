@@ -22,7 +22,7 @@ module OpenApiSDK
         field :email, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'email', 'style': 'form', 'explode': true } }
         # Filter the partner list based on the partner's `tenantId`. The value must be a string. Combines with the other filters.
         field :tenant_id, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'tenantId', 'style': 'form', 'explode': true } }
-        # A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported.
+        # A search query to filter partners by ID, name, email, company name, description, social platforms, or referral links. Partial matches are supported. Wrap the query in double quotes to match whole words only, so `"john"` does not match `johnny`.
         field :search, Crystalline::Nilable.new(::String), { 'query_param': { 'field_name': 'search', 'style': 'form', 'explode': true } }
         # The page number for pagination. The first page is `1`.
         field :page, Crystalline::Nilable.new(::Integer), { 'query_param': { 'field_name': 'page', 'style': 'form', 'explode': true } }
