@@ -22,7 +22,7 @@ module OpenApiSDK
         field :customer, Crystalline::Nilable.new(Models::Operations::Customer), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('customer') } }
         # The partner link ID to associate the commission with. If not provided, default to the link with the most revenue.
         field :link_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('linkId') } }
-        # The date and time of the lead event. If not provided, defaults to the current date and time.
+        # The date and time of the lead event. If not provided, defaults to the current date and time. Cannot be after today (UTC). A later time today is saved as the current time.
         field :date, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('date') } }
         # The lead event object to associate the commission with.
         field :lead, Crystalline::Nilable.new(Models::Operations::Lead), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('lead') } }

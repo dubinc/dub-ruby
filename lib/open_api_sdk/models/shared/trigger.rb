@@ -7,13 +7,14 @@
 module OpenApiSDK
   module Models
     module Shared
-      # Trigger - The type of trigger method: link click or QR scan
+      # Trigger - The type of trigger method: link click, QR scan, page view, deep link or direct attribution
       class Trigger < T::Enum
         enums do
           QR = new('qr')
           LINK = new('link')
           PAGEVIEW = new('pageview')
           DEEPLINK = new('deeplink')
+          DIRECT = new('direct')
         end
       end
     end
