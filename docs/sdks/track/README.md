@@ -79,11 +79,13 @@ s = ::OpenApiSDK::Dub.new(
   )
 )
 
-req = Models::Operations::TrackSaleRequestBody.new(
-  customer_external_id: '<id>',
-  amount: 594_903,
-  event_name: 'Invoice paid',
-  lead_event_name: 'Cloned template 1481267'
+req = Models::Operations::TrackSaleRequest.new(
+  request_body: Models::Operations::TrackSaleRequestBody.new(
+    customer_external_id: '<id>',
+    amount: 594_903,
+    event_name: 'Invoice paid',
+    lead_event_name: 'Cloned template 1481267'
+  )
 )
 res = s.track.sale(request: req)
 
@@ -95,9 +97,9 @@ end
 
 ### Parameters
 
-| Parameter                                                                                   | Type                                                                                        | Required                                                                                    | Description                                                                                 |
-| ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| `request`                                                                                   | [Models::Operations::TrackSaleRequestBody](../../models/operations/tracksalerequestbody.md) | :heavy_check_mark:                                                                          | The request object to use for the request.                                                  |
+| Parameter                                                                           | Type                                                                                | Required                                                                            | Description                                                                         |
+| ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `request`                                                                           | [Models::Operations::TrackSaleRequest](../../models/operations/tracksalerequest.md) | :heavy_check_mark:                                                                  | The request object to use for the request.                                          |
 
 ### Response
 
