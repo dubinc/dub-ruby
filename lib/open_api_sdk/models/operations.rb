@@ -273,6 +273,7 @@ module OpenApiSDK
       autoload :TrackLeadRequestBody, 'open_api_sdk/models/operations/tracklead_requestbody.rb'
       autoload :TrackLeadResponseBody, 'open_api_sdk/models/operations/tracklead_responsebody.rb'
       autoload :TrackSaleCustomer, 'open_api_sdk/models/operations/tracksale_customer.rb'
+      autoload :TrackSaleRequest, 'open_api_sdk/models/operations/tracksale_request.rb'
       autoload :TrackSaleRequestBody, 'open_api_sdk/models/operations/tracksale_requestbody.rb'
       autoload :TrackSaleResponseBody, 'open_api_sdk/models/operations/tracksale_responsebody.rb'
       autoload :TrackSaleSale, 'open_api_sdk/models/operations/tracksale_sale.rb'

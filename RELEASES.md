@@ -1549,3 +1549,13 @@ Based on:
 - [ruby v0.13.2] .
 ### Releases
 - [Ruby Gems v0.13.2] https://rubygems.org/gems/dub/versions/0.13.2 - .
+
+## 2026-12-19 04:39:04
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [ruby v0.13.3] .
+### Releases
+- [Ruby Gems v0.13.3] https://rubygems.org/gems/dub/versions/0.13.3 - .

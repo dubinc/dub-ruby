@@ -14,6 +14,7 @@ module OpenApiSDK
           STABLECOIN = new('stablecoin')
           PAYPAL = new('paypal')
           TREMENDOUS = new('tremendous')
+          WIRE = new('wire')
         end
       end
     end
