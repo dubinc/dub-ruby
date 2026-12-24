@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # Trigger - The type of trigger method: link click, QR scan, page view, deep link or direct attribution
-      class Trigger < T::Enum
+      class Trigger
+        include ::Crystalline::Enum
         enums do
           QR = new('qr')
           LINK = new('link')
@@ -16,6 +17,7 @@ module OpenApiSDK
           DEEPLINK = new('deeplink')
           DIRECT = new('direct')
         end
+        open!
       end
     end
   end

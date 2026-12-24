@@ -8,6 +8,9 @@ The partner's identity verification status. Null means not yet initiated.
 require "dub"
 
 value = IdentityVerificationStatus::STARTED
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = IdentityVerificationStatus.deserialize("custom_value")
 ```
 
 

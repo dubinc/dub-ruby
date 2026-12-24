@@ -6,6 +6,9 @@
 require "dub"
 
 value = GetCustomersType::PERCENTAGE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = GetCustomersType.deserialize("custom_value")
 ```
 
 

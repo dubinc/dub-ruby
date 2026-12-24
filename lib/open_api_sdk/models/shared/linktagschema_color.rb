@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # LinkTagSchemaColor - The color of the tag.
-      class LinkTagSchemaColor < T::Enum
+      class LinkTagSchemaColor
+        include ::Crystalline::Enum
         enums do
           RED = new('red')
           YELLOW = new('yellow')
@@ -19,6 +20,7 @@ module OpenApiSDK
           GRAY = new('gray')
           PINK = new('pink')
         end
+        open!
       end
     end
   end

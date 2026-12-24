@@ -8,6 +8,9 @@ Preset reason when the application was rejected.
 require "dub"
 
 value = ListPartnersRejectionReason::NEEDS_MORE_DETAIL
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListPartnersRejectionReason.deserialize("custom_value")
 ```
 
 

@@ -8,6 +8,9 @@ The color of the tag.
 require "dub"
 
 value = LinkTagSchemaColor::RED
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = LinkTagSchemaColor.deserialize("custom_value")
 ```
 
 

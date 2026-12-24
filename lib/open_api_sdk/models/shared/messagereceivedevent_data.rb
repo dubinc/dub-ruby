@@ -23,7 +23,7 @@ module OpenApiSDK
 
         field :attachments, Crystalline::Array.new(Models::Shared::Attachments), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('attachments'), required: true } }
         # Whether your program or the partner sent the message.
-        field :source_type, Models::Shared::SourceType, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('sourceType'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::SourceType, false) } }
+        field :source_type, Models::Shared::SourceType, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('sourceType'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::SourceType, false) } }
         # The partner in the conversation. `email` is `null` for partners from the network who haven't joined your program.
         field :partner, Models::Shared::MessageReceivedEventPartner, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('partner'), required: true } }
 

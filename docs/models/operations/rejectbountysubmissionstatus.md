@@ -8,6 +8,9 @@ The status of the submission
 require "dub"
 
 value = RejectBountySubmissionStatus::DRAFT
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = RejectBountySubmissionStatus.deserialize("custom_value")
 ```
 
 

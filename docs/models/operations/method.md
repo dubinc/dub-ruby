@@ -6,6 +6,9 @@
 require "dub"
 
 value = Method::CONNECT
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Method.deserialize("custom_value")
 ```
 
 
@@ -17,3 +20,4 @@ value = Method::CONNECT
 | `STABLECOIN` | stablecoin   |
 | `PAYPAL`     | paypal       |
 | `TREMENDOUS` | tremendous   |
+| `WIRE`       | wire         |

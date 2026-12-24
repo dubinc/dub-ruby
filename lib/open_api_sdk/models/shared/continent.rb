@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # Continent - The 2-letter ISO 3166-1 code representing the continent associated with the location of the user.
-      class Continent < T::Enum
+      class Continent
+        include ::Crystalline::Enum
         enums do
           AF = new('AF')
           AN = new('AN')
@@ -18,6 +19,7 @@ module OpenApiSDK
           OC = new('OC')
           SA = new('SA')
         end
+        open!
       end
     end
   end

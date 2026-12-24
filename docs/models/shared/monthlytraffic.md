@@ -8,6 +8,9 @@ The partner's monthly traffic.
 require "dub"
 
 value = MonthlyTraffic::ZERO_TO_ONE_THOUSAND
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = MonthlyTraffic.deserialize("custom_value")
 ```
 
 

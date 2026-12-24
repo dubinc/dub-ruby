@@ -17,9 +17,9 @@ module OpenApiSDK
         # The partner's full legal name.
         field :name, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('name'), required: true } }
         # The status of the partner's enrollment in the program.
-        field :status, Models::Operations::ListProgramApplicationsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListProgramApplicationsStatus, false) } }
+        field :status, Models::Operations::ListProgramApplicationsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListProgramApplicationsStatus, false) } }
         # The partner's network status on Dub.
-        field :network_status, Models::Operations::ListProgramApplicationsNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListProgramApplicationsNetworkStatus, false) } }
+        field :network_status, Models::Operations::ListProgramApplicationsNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListProgramApplicationsNetworkStatus, false) } }
         # If the partner profile type is a company, this is the partner's legal company name.
         field :company_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('companyName'), required: true } }
         # The partner's email address. Should be a unique value across Dub.
@@ -29,7 +29,7 @@ module OpenApiSDK
         # The partner's country (required for tax purposes).
         field :country, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('country'), required: true } }
         # The partner's default payout method. Connect: Bank account payouts via Stripe Connect; Stablecoin: USDC payouts directly to a crypto wallet; PayPal: Payouts via PayPal
-        field :default_payout_method, Crystalline::Nilable.new(Models::Operations::ListProgramApplicationsDefaultPayoutMethod), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('defaultPayoutMethod'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListProgramApplicationsDefaultPayoutMethod, false) } }
+        field :default_payout_method, Crystalline::Nilable.new(Models::Operations::ListProgramApplicationsDefaultPayoutMethod), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('defaultPayoutMethod'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListProgramApplicationsDefaultPayoutMethod, false) } }
         # The date when the partner enabled payouts.
         field :payouts_enabled_at, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('payoutsEnabledAt'), required: true } }
         # A brief description of the partner and their background.

@@ -17,7 +17,7 @@ module OpenApiSDK
         # The partner's full legal name.
         field :name, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('name'), required: true } }
         # The partner's network status on Dub.
-        field :network_status, Models::Shared::PartnerEnrolledEventNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::PartnerEnrolledEventNetworkStatus, false) } }
+        field :network_status, Models::Shared::PartnerEnrolledEventNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::PartnerEnrolledEventNetworkStatus, false) } }
         # The program's unique ID on Dub.
         field :program_id, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('programId'), required: true } }
         # The partner's unique ID on Dub.
@@ -25,7 +25,7 @@ module OpenApiSDK
 
         field :created_at, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('createdAt'), required: true } }
         # The status of the partner's enrollment in the program.
-        field :status, Models::Shared::Status, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::Status, false) } }
+        field :status, Models::Shared::Status, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::Status, false) } }
         # The partner's unique username on Dub.
         field :username, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('username'), required: true } }
         # The partner's email address. Should be a unique value across Dub.
@@ -37,7 +37,7 @@ module OpenApiSDK
         # If the partner profile type is a company, this is the partner's legal company name.
         field :company_name, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('companyName'), required: true } }
         # The partner's default payout method. Connect: Bank account payouts via Stripe Connect; Stablecoin: USDC payouts directly to a crypto wallet; PayPal: Payouts via PayPal
-        field :default_payout_method, Crystalline::Nilable.new(Models::Shared::DefaultPayoutMethod), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('defaultPayoutMethod'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::DefaultPayoutMethod, false) } }
+        field :default_payout_method, Crystalline::Nilable.new(Models::Shared::DefaultPayoutMethod), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('defaultPayoutMethod'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::DefaultPayoutMethod, false) } }
         # The partner's PayPal email (for receiving payouts via PayPal).
         field :paypal_email, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('paypalEmail'), required: true } }
         # The partner's Stripe Connect ID (for receiving payouts via Stripe).
@@ -75,7 +75,7 @@ module OpenApiSDK
         # If the partner was banned from the program, this is the date of the ban.
         field :banned_at, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('bannedAt') } }
         # If the partner was banned from the program, this is the reason for the ban.
-        field :banned_reason, Crystalline::Nilable.new(Models::Shared::BannedReason), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('bannedReason'), 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::BannedReason, true) } }
+        field :banned_reason, Crystalline::Nilable.new(Models::Shared::BannedReason), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('bannedReason'), 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::BannedReason, true) } }
         # Linked program application, including review outcome when applicable.
         field :application, Crystalline::Nilable.new(Models::Shared::Application), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('application') } }
         # The total number of clicks on the partner's links

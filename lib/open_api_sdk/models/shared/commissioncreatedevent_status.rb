@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # CommissionCreatedEventStatus - The current status of the commission.
-      class CommissionCreatedEventStatus < T::Enum
+      class CommissionCreatedEventStatus
+        include ::Crystalline::Enum
         enums do
           PENDING = new('pending')
           PROCESSED = new('processed')
@@ -19,6 +20,7 @@ module OpenApiSDK
           CANCELED = new('canceled')
           HOLD = new('hold')
         end
+        open!
       end
     end
   end

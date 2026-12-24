@@ -8,6 +8,9 @@ The type of trigger method: link click, QR scan, page view, deep link or direct 
 require "dub"
 
 value = Trigger::QR
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Trigger.deserialize("custom_value")
 ```
 
 

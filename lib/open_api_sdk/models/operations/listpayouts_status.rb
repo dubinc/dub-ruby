@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
 
-      class ListPayoutsStatus < T::Enum
+      class ListPayoutsStatus
+        include ::Crystalline::Enum
         enums do
           PENDING = new('pending')
           PROCESSING = new('processing')
@@ -18,6 +19,7 @@ module OpenApiSDK
           FAILED = new('failed')
           CANCELED = new('canceled')
         end
+        open!
       end
     end
   end

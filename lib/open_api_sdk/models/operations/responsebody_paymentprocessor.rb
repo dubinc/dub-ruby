@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # ResponseBodyPaymentProcessor - The payment processor via which the sale was made.
-      class ResponseBodyPaymentProcessor < T::Enum
+      class ResponseBodyPaymentProcessor
+        include ::Crystalline::Enum
         enums do
           STRIPE = new('stripe')
           SHOPIFY = new('shopify')
@@ -20,6 +21,7 @@ module OpenApiSDK
           DUB = new('dub')
           CUSTOM = new('custom')
         end
+        open!
       end
     end
   end

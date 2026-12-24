@@ -19,7 +19,7 @@ module OpenApiSDK
 
         field :currency, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('currency'), required: true } }
 
-        field :status, Models::Operations::ListPayoutsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListPayoutsStatus, false) } }
+        field :status, Models::Operations::ListPayoutsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListPayoutsStatus, false) } }
 
         field :created_at, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('createdAt'), required: true } }
 
@@ -37,9 +37,9 @@ module OpenApiSDK
 
         field :paid_at, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('paidAt'), required: true } }
 
-        field :mode, Crystalline::Nilable.new(Models::Operations::ListPayoutsMode), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('mode'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListPayoutsMode, false) } }
+        field :mode, Crystalline::Nilable.new(Models::Operations::ListPayoutsMode), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('mode'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListPayoutsMode, false) } }
 
-        field :method, Crystalline::Nilable.new(Models::Operations::Method), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('method'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::Method, false) } }
+        field :method, Crystalline::Nilable.new(Models::Operations::Method), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('method'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::Method, false) } }
 
         field :description, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('description') } }
 

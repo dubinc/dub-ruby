@@ -8,13 +8,15 @@ module OpenApiSDK
   module Models
     module Operations
       # CreatePartnerRejectionReason - Preset reason when the application was rejected.
-      class CreatePartnerRejectionReason < T::Enum
+      class CreatePartnerRejectionReason
+        include ::Crystalline::Enum
         enums do
           NEEDS_MORE_DETAIL = new('needsMoreDetail')
           DOES_NOT_MEET_REQUIREMENTS = new('doesNotMeetRequirements')
           NOT_THE_RIGHT_FIT = new('notTheRightFit')
           OTHER = new('other')
         end
+        open!
       end
     end
   end

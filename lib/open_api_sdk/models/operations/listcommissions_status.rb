@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # ListCommissionsStatus - The current status of the commission.
-      class ListCommissionsStatus < T::Enum
+      class ListCommissionsStatus
+        include ::Crystalline::Enum
         enums do
           PENDING = new('pending')
           PROCESSED = new('processed')
@@ -19,6 +20,7 @@ module OpenApiSDK
           CANCELED = new('canceled')
           HOLD = new('hold')
         end
+        open!
       end
     end
   end

@@ -6,6 +6,9 @@
 require "dub"
 
 value = Type::DEFAULT
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Type.deserialize("custom_value")
 ```
 
 

@@ -17,7 +17,7 @@ module OpenApiSDK
         # The currency of the sale. Accepts ISO 4217 currency codes. Sales will be automatically converted and stored as USD at the latest exchange rates. Learn more: https://d.to/currency
         field :currency, ::Object, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('currency'), required: true } }
         # The payment processor via which the sale was made.
-        field :payment_processor, Crystalline::Nilable.new(Models::Operations::ResponseBodyPaymentProcessor), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('paymentProcessor'), 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ResponseBodyPaymentProcessor, true) } }
+        field :payment_processor, Crystalline::Nilable.new(Models::Operations::ResponseBodyPaymentProcessor), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('paymentProcessor'), 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ResponseBodyPaymentProcessor, true) } }
         # The invoice ID of the sale. Can be used as a idempotency key – only one sale event can be recorded for a given invoice ID.
         field :invoice_id, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('invoiceId') } }
 

@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # RejectBountySubmissionStatus - The status of the submission
-      class RejectBountySubmissionStatus < T::Enum
+      class RejectBountySubmissionStatus
+        include ::Crystalline::Enum
         enums do
           DRAFT = new('draft')
           SUBMITTED = new('submitted')
@@ -16,6 +17,7 @@ module OpenApiSDK
           REJECTED = new('rejected')
           PARTIALLY_APPROVED = new('partiallyApproved')
         end
+        open!
       end
     end
   end

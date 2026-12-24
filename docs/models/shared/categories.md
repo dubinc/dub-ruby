@@ -6,6 +6,9 @@
 require "dub"
 
 value = Categories::AI
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Categories.deserialize("custom_value")
 ```
 
 

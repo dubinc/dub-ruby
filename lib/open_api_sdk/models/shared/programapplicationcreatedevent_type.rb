@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class ProgramApplicationCreatedEventType < T::Enum
+      class ProgramApplicationCreatedEventType
+        include ::Crystalline::Enum
         enums do
           WEBSITE = new('website')
           YOUTUBE = new('youtube')
@@ -17,6 +18,7 @@ module OpenApiSDK
           INSTAGRAM = new('instagram')
           TIKTOK = new('tiktok')
         end
+        open!
       end
     end
   end

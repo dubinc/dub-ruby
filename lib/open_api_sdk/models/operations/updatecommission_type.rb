@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # UpdateCommissionType - The type of commission. Can be `click`, `lead`, `sale`, `referral`, or `custom`.
-      class UpdateCommissionType < T::Enum
+      class UpdateCommissionType
+        include ::Crystalline::Enum
         enums do
           CLICK = new('click')
           LEAD = new('lead')
@@ -16,6 +17,7 @@ module OpenApiSDK
           REFERRAL = new('referral')
           CUSTOM = new('custom')
         end
+        open!
       end
     end
   end

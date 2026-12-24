@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Operations
       # CreateMessageSourceType - Whether your program or the partner sent the message.
-      class CreateMessageSourceType < T::Enum
+      class CreateMessageSourceType
+        include ::Crystalline::Enum
         enums do
           PROGRAM = new('program')
           PARTNER = new('partner')
         end
+        open!
       end
     end
   end

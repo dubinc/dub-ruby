@@ -8,12 +8,14 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class Provider < T::Enum
+      class Provider
+        include ::Crystalline::Enum
         enums do
           STRIPE = new('stripe')
           SHOPIFY = new('shopify')
           CUSTOM = new('custom')
         end
+        open!
       end
     end
   end

@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class PreferredEarningStructures < T::Enum
+      class PreferredEarningStructures
+        include ::Crystalline::Enum
         enums do
           REVENUE_SHARE = new('Revenue_Share')
           PER_LEAD = new('Per_Lead')
@@ -16,6 +17,7 @@ module OpenApiSDK
           PER_CLICK = new('Per_Click')
           ONE_TIME_PAYMENT = new('One_Time_Payment')
         end
+        open!
       end
     end
   end

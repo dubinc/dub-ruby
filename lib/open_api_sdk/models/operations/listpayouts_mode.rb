@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Operations
 
-      class ListPayoutsMode < T::Enum
+      class ListPayoutsMode
+        include ::Crystalline::Enum
         enums do
           INTERNAL = new('internal')
           EXTERNAL = new('external')
         end
+        open!
       end
     end
   end

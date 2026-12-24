@@ -6,6 +6,9 @@
 require "dub"
 
 value = NetworkPartnerType::WEBSITE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = NetworkPartnerType.deserialize("custom_value")
 ```
 
 

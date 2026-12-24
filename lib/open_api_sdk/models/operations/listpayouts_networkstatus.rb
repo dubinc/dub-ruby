@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # ListPayoutsNetworkStatus - The partner's network status on Dub.
-      class ListPayoutsNetworkStatus < T::Enum
+      class ListPayoutsNetworkStatus
+        include ::Crystalline::Enum
         enums do
           DRAFT = new('draft')
           SUBMITTED = new('submitted')
@@ -17,6 +18,7 @@ module OpenApiSDK
           TRUSTED = new('trusted')
           BANNED = new('banned')
         end
+        open!
       end
     end
   end

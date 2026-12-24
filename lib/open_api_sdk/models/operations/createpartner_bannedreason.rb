@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # CreatePartnerBannedReason - If the partner was banned from the program, this is the reason for the ban.
-      class CreatePartnerBannedReason < T::Enum
+      class CreatePartnerBannedReason
+        include ::Crystalline::Enum
         enums do
           TOS_VIOLATION = new('tos_violation')
           INAPPROPRIATE_CONTENT = new('inappropriate_content')
@@ -17,6 +18,7 @@ module OpenApiSDK
           SPAM = new('spam')
           BRAND_ABUSE = new('brand_abuse')
         end
+        open!
       end
     end
   end

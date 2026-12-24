@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class Type < T::Enum
+      class Type
+        include ::Crystalline::Enum
         enums do
           DEFAULT = new('default')
           MEGA = new('mega')
         end
+        open!
       end
     end
   end

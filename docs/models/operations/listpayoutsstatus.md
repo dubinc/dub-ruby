@@ -6,6 +6,9 @@
 require "dub"
 
 value = ListPayoutsStatus::PENDING
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListPayoutsStatus.deserialize("custom_value")
 ```
 
 

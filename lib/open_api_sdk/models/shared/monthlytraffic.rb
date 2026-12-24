@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # MonthlyTraffic - The partner's monthly traffic.
-      class MonthlyTraffic < T::Enum
+      class MonthlyTraffic
+        include ::Crystalline::Enum
         enums do
           ZERO_TO_ONE_THOUSAND = new('ZeroToOneThousand')
           ONE_THOUSAND_TO_TEN_THOUSAND = new('OneThousandToTenThousand')
@@ -16,6 +17,7 @@ module OpenApiSDK
           FIFTY_THOUSAND_TO_ONE_HUNDRED_THOUSAND = new('FiftyThousandToOneHundredThousand')
           ONE_HUNDRED_THOUSAND_PLUS = new('OneHundredThousandPlus')
         end
+        open!
       end
     end
   end

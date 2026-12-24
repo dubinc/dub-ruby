@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # IdentityVerificationStatus - The partner's identity verification status. Null means not yet initiated.
-      class IdentityVerificationStatus < T::Enum
+      class IdentityVerificationStatus
+        include ::Crystalline::Enum
         enums do
           STARTED = new('started')
           SUBMITTED = new('submitted')
@@ -19,6 +20,7 @@ module OpenApiSDK
           ABANDONED = new('abandoned')
           REVIEW = new('review')
         end
+        open!
       end
     end
   end

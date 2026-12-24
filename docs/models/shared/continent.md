@@ -8,6 +8,9 @@ The 2-letter ISO 3166-1 code representing the continent associated with the loca
 require "dub"
 
 value = Continent::AF
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Continent.deserialize("custom_value")
 ```
 
 

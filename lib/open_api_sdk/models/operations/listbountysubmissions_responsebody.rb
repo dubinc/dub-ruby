@@ -19,7 +19,7 @@ module OpenApiSDK
         # The ID of the partner
         field :partner_id, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('partnerId'), required: true } }
         # The status of the submission
-        field :status, Models::Operations::ListBountySubmissionsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::ListBountySubmissionsStatus, false) } }
+        field :status, Models::Operations::ListBountySubmissionsStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('status'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::ListBountySubmissionsStatus, false) } }
         # The date and time the submission was created
         field :created_at, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('createdAt'), required: true } }
         # The period number for this submission (1-indexed)
