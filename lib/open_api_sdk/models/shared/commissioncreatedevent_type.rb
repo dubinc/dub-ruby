@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # CommissionCreatedEventType - The type of commission. Can be `click`, `lead`, `sale`, `referral`, or `custom`.
-      class CommissionCreatedEventType < T::Enum
+      class CommissionCreatedEventType
+        include ::Crystalline::Enum
         enums do
           CLICK = new('click')
           LEAD = new('lead')
@@ -16,6 +17,7 @@ module OpenApiSDK
           REFERRAL = new('referral')
           CUSTOM = new('custom')
         end
+        open!
       end
     end
   end

@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Shared
       # ProfileType - The partner's profile type on Dub.
-      class ProfileType < T::Enum
+      class ProfileType
+        include ::Crystalline::Enum
         enums do
           INDIVIDUAL = new('individual')
           COMPANY = new('company')
         end
+        open!
       end
     end
   end

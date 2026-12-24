@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class Categories < T::Enum
+      class Categories
+        include ::Crystalline::Enum
         enums do
           AI = new('AI')
           DEVELOPMENT = new('Development')
@@ -23,6 +24,7 @@ module OpenApiSDK
           CONSUMER = new('Consumer')
           SUPPORT = new('Support')
         end
+        open!
       end
     end
   end

@@ -6,6 +6,9 @@
 require "dub"
 
 value = ListProgramApplicationsType::WEBSITE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListProgramApplicationsType.deserialize("custom_value")
 ```
 
 

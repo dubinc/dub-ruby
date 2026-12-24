@@ -8,6 +8,9 @@ If the partner was banned from the program, this is the reason for the ban.
 require "dub"
 
 value = BannedReason::TOS_VIOLATION
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = BannedReason.deserialize("custom_value")
 ```
 
 

@@ -8,6 +8,9 @@ The color of the tag.
 require "dub"
 
 value = Color::RED
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Color.deserialize("custom_value")
 ```
 
 

@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Operations
 
-      class GetCustomersType < T::Enum
+      class GetCustomersType
+        include ::Crystalline::Enum
         enums do
           PERCENTAGE = new('percentage')
           FLAT = new('flat')
         end
+        open!
       end
     end
   end

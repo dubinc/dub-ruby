@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # NetworkStatus - The partner's network status on Dub.
-      class NetworkStatus < T::Enum
+      class NetworkStatus
+        include ::Crystalline::Enum
         enums do
           DRAFT = new('draft')
           SUBMITTED = new('submitted')
@@ -17,6 +18,7 @@ module OpenApiSDK
           TRUSTED = new('trusted')
           BANNED = new('banned')
         end
+        open!
       end
     end
   end

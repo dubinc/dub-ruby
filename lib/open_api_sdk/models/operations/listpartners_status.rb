@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Operations
       # ListPartnersStatus - The status of the partner's enrollment in the program.
-      class ListPartnersStatus < T::Enum
+      class ListPartnersStatus
+        include ::Crystalline::Enum
         enums do
           PENDING = new('pending')
           APPROVED = new('approved')
@@ -19,6 +20,7 @@ module OpenApiSDK
           BANNED = new('banned')
           ARCHIVED = new('archived')
         end
+        open!
       end
     end
   end

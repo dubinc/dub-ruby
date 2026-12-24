@@ -8,13 +8,16 @@ module OpenApiSDK
   module Models
     module Shared
       # DefaultPayoutMethod - The partner's default payout method. Connect: Bank account payouts via Stripe Connect; Stablecoin: USDC payouts directly to a crypto wallet; PayPal: Payouts via PayPal
-      class DefaultPayoutMethod < T::Enum
+      class DefaultPayoutMethod
+        include ::Crystalline::Enum
         enums do
           CONNECT = new('connect')
           STABLECOIN = new('stablecoin')
           PAYPAL = new('paypal')
           TREMENDOUS = new('tremendous')
+          WIRE = new('wire')
         end
+        open!
       end
     end
   end

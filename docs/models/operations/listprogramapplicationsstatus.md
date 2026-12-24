@@ -8,6 +8,9 @@ The status of the partner's enrollment in the program.
 require "dub"
 
 value = ListProgramApplicationsStatus::PENDING
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListProgramApplicationsStatus.deserialize("custom_value")
 ```
 
 

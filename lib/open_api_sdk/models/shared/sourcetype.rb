@@ -8,11 +8,13 @@ module OpenApiSDK
   module Models
     module Shared
       # SourceType - Whether your program or the partner sent the message.
-      class SourceType < T::Enum
+      class SourceType
+        include ::Crystalline::Enum
         enums do
           PROGRAM = new('program')
           PARTNER = new('partner')
         end
+        open!
       end
     end
   end

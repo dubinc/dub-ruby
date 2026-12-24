@@ -6,6 +6,9 @@
 require "dub"
 
 value = ProgramApplicationCreatedEventType::WEBSITE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ProgramApplicationCreatedEventType.deserialize("custom_value")
 ```
 
 

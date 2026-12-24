@@ -19,7 +19,6 @@ module OpenApiSDK
   autoload :Commissions, 'open_api_sdk/commissions'
   autoload :Payouts, 'open_api_sdk/payouts'
   autoload :EmbedTokens, 'open_api_sdk/embed_tokens'
-  autoload :QRCodes, 'open_api_sdk/qr_codes'
   autoload :Bounties, 'open_api_sdk/bounties'
   autoload :Messages, 'open_api_sdk/messages'
   module Models

@@ -8,6 +8,9 @@ The error code.
 require "dub"
 
 value = Code::BAD_REQUEST
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = Code.deserialize("custom_value")
 ```
 
 

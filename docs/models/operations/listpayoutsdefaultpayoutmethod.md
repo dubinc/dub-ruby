@@ -8,6 +8,9 @@ The partner's default payout method. Connect: Bank account payouts via Stripe Co
 require "dub"
 
 value = ListPayoutsDefaultPayoutMethod::CONNECT
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListPayoutsDefaultPayoutMethod.deserialize("custom_value")
 ```
 
 
@@ -19,3 +22,4 @@ value = ListPayoutsDefaultPayoutMethod::CONNECT
 | `STABLECOIN` | stablecoin   |
 | `PAYPAL`     | paypal       |
 | `TREMENDOUS` | tremendous   |
+| `WIRE`       | wire         |

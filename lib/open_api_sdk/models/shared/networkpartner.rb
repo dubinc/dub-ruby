@@ -17,11 +17,11 @@ module OpenApiSDK
         # The partner's full legal name.
         field :name, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('name'), required: true } }
         # The partner's profile type on Dub.
-        field :profile_type, Models::Shared::ProfileType, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('profileType'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::ProfileType, false) } }
+        field :profile_type, Models::Shared::ProfileType, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('profileType'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::ProfileType, false) } }
         # The date when the partner was created on Dub.
         field :created_at, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('createdAt'), required: true } }
         # The partner's network status on Dub.
-        field :network_status, Models::Shared::NetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::NetworkStatus, false) } }
+        field :network_status, Models::Shared::NetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::NetworkStatus, false) } }
         # The categories of the programs the partner is approved in. Only set for the `discover` status.
         field :categories, Crystalline::Array.new(Models::Shared::Categories), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('categories'), required: true } }
         # The partner's website and social profiles, including when each was verified and audience stats (subscribers, views, and posts).
@@ -37,7 +37,7 @@ module OpenApiSDK
         # The partner's sales channels.
         field :sales_channels, Crystalline::Nilable.new(Crystalline::Array.new(Models::Shared::SalesChannels)), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('salesChannels') } }
         # The partner's identity verification status. Null means not yet initiated.
-        field :identity_verification_status, Crystalline::Nilable.new(Models::Shared::IdentityVerificationStatus), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('identityVerificationStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::IdentityVerificationStatus, false) } }
+        field :identity_verification_status, Crystalline::Nilable.new(Models::Shared::IdentityVerificationStatus), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('identityVerificationStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::IdentityVerificationStatus, false) } }
         # The date when the partner's identity was verified.
         field :identity_verified_at, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('identityVerifiedAt'), required: true } }
         # The date when you starred the partner.
@@ -51,7 +51,7 @@ module OpenApiSDK
         # A brief description of the partner and their background.
         field :description, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('description') } }
         # The partner's monthly traffic.
-        field :monthly_traffic, Crystalline::Nilable.new(Models::Shared::MonthlyTraffic), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('monthlyTraffic'), 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::MonthlyTraffic, true) } }
+        field :monthly_traffic, Crystalline::Nilable.new(Models::Shared::MonthlyTraffic), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('monthlyTraffic'), 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::MonthlyTraffic, true) } }
 
         sig { params(id: ::String, name: ::String, profile_type: Models::Shared::ProfileType, created_at: ::String, network_status: Models::Shared::NetworkStatus, categories: T::Array[Models::Shared::Categories], platforms: T::Array[Models::Shared::Platforms], company_name: T.nilable(::String), country: T.nilable(::String), image: T.nilable(::String), preferred_earning_structures: T.nilable(T::Array[Models::Shared::PreferredEarningStructures]), sales_channels: T.nilable(T::Array[Models::Shared::SalesChannels]), identity_verification_status: T.nilable(Models::Shared::IdentityVerificationStatus), identity_verified_at: T.nilable(::String), starred_at: T.nilable(::String), invited_at: T.nilable(::String), ignored_at: T.nilable(::String), recruited_at: T.nilable(::String), description: T.nilable(::String), monthly_traffic: T.nilable(Models::Shared::MonthlyTraffic)).void }
         def initialize(id:, name:, profile_type:, created_at:, network_status:, categories:, platforms:, company_name: nil, country: nil, image: nil, preferred_earning_structures: nil, sales_channels: nil, identity_verification_status: nil, identity_verified_at: nil, starred_at: nil, invited_at: nil, ignored_at: nil, recruited_at: nil, description: nil, monthly_traffic: nil)

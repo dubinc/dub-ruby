@@ -8,6 +8,9 @@ Whether your program or the partner sent the message.
 require "dub"
 
 value = SourceType::PROGRAM
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = SourceType.deserialize("custom_value")
 ```
 
 

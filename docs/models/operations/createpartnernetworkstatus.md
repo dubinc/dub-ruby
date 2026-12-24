@@ -8,6 +8,9 @@ The partner's network status on Dub.
 require "dub"
 
 value = CreatePartnerNetworkStatus::DRAFT
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = CreatePartnerNetworkStatus.deserialize("custom_value")
 ```
 
 

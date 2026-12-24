@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # Code - The error code.
-      class Code < T::Enum
+      class Code
+        include ::Crystalline::Enum
         enums do
           BAD_REQUEST = new('bad_request')
           UNAUTHORIZED = new('unauthorized')
@@ -23,6 +24,7 @@ module OpenApiSDK
           INTERNAL_SERVER_ERROR = new('internal_server_error')
           SERVICE_UNAVAILABLE = new('service_unavailable')
         end
+        open!
       end
     end
   end

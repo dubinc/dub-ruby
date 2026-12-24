@@ -8,6 +8,9 @@ The payment processor via which the sale was made.
 require "dub"
 
 value = ResponseBodyPaymentProcessor::STRIPE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ResponseBodyPaymentProcessor.deserialize("custom_value")
 ```
 
 

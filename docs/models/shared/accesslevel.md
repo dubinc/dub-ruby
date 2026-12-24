@@ -8,6 +8,9 @@ The workspace-level access level settings for the folder. Default is `write` whi
 require "dub"
 
 value = AccessLevel::WRITE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = AccessLevel.deserialize("custom_value")
 ```
 
 

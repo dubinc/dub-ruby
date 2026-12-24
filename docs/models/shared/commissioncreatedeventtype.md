@@ -8,6 +8,9 @@ The type of commission. Can be `click`, `lead`, `sale`, `referral`, or `custom`.
 require "dub"
 
 value = CommissionCreatedEventType::CLICK
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = CommissionCreatedEventType.deserialize("custom_value")
 ```
 
 

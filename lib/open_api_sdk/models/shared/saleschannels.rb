@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
 
-      class SalesChannels < T::Enum
+      class SalesChannels
+        include ::Crystalline::Enum
         enums do
           BLOGS = new('Blogs')
           COUPONS = new('Coupons')
@@ -18,6 +19,7 @@ module OpenApiSDK
           EVENTS = new('Events')
           COMPANY_REFERRALS = new('Company_Referrals')
         end
+        open!
       end
     end
   end

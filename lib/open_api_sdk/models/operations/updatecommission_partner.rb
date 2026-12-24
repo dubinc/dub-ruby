@@ -17,7 +17,7 @@ module OpenApiSDK
         # The partner's full legal name.
         field :name, ::String, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('name'), required: true } }
         # The partner's network status on Dub.
-        field :network_status, Models::Operations::UpdateCommissionNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Operations::UpdateCommissionNetworkStatus, false) } }
+        field :network_status, Models::Operations::UpdateCommissionNetworkStatus, { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('networkStatus'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Operations::UpdateCommissionNetworkStatus, false) } }
         # The partner's email address. Should be a unique value across Dub.
         field :email, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('email'), required: true } }
         # The partner's avatar image.

@@ -333,12 +333,6 @@ actions:
         - "lang": "ruby"
           "label": "rejectProgramApplication"
           "source": "require 'dub'\n\nModels = ::OpenApiSDK::Models\ns = ::OpenApiSDK::Dub.new(\n  security: Models::Shared::Security.new(\n    token: 'DUB_API_KEY'\n  )\n)\n\nreq = Models::Operations::RejectProgramApplicationRequestBody.new(\n  partner_id: '<id>'\n)\nres = s.program_applications.reject(request: req)\n\nunless res.nil?\n  # handle response\nend"
-  - target: $["paths"]["/qr"]["get"]
-    update:
-      "x-codeSamples":
-        - "lang": "ruby"
-          "label": "getQRCode"
-          "source": "require 'dub'\n\nModels = ::OpenApiSDK::Models\ns = ::OpenApiSDK::Dub.new(\n  security: Models::Shared::Security.new(\n    token: 'DUB_API_KEY'\n  )\n)\n\nreq = Models::Operations::GetQRCodeRequest.new(\n  url: 'https://needy-newsstand.biz/',\n  bg_color: '#FFFFFF'\n)\nres = s.qr_codes.get(request: req)\n\nunless res.nil?\n  # handle response\nend"
   - target: $["paths"]["/tags"]["get"]
     update:
       "x-codeSamples":

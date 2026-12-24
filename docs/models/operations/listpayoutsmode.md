@@ -6,6 +6,9 @@
 require "dub"
 
 value = ListPayoutsMode::INTERNAL
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListPayoutsMode.deserialize("custom_value")
 ```
 
 

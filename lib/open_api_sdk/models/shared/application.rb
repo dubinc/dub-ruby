@@ -13,7 +13,7 @@ module OpenApiSDK
         include Crystalline::MetadataFields
 
         # Preset reason when the application was rejected.
-        field :rejection_reason, Crystalline::Nilable.new(Models::Shared::RejectionReason), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('rejectionReason'), required: true, 'decoder': ::OpenApiSDK::Utils.enum_from_string(Models::Shared::RejectionReason, false) } }
+        field :rejection_reason, Crystalline::Nilable.new(Models::Shared::RejectionReason), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('rejectionReason'), required: true, 'decoder': ::OpenApiSDK::Utils.open_enum_from_string(Models::Shared::RejectionReason, false) } }
         # Free-form note when the application was rejected.
         field :rejection_note, Crystalline::Nilable.new(::String), { 'format_json': { 'letter_case': ::OpenApiSDK::Utils.field_name('rejectionNote'), required: true } }
         # When the application was approved or rejected.

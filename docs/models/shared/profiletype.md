@@ -8,6 +8,9 @@ The partner's profile type on Dub.
 require "dub"
 
 value = ProfileType::INDIVIDUAL
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ProfileType.deserialize("custom_value")
 ```
 
 

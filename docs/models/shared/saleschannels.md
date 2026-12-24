@@ -6,6 +6,9 @@
 require "dub"
 
 value = SalesChannels::BLOGS
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = SalesChannels.deserialize("custom_value")
 ```
 
 

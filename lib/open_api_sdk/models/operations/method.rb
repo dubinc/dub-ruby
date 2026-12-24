@@ -8,13 +8,16 @@ module OpenApiSDK
   module Models
     module Operations
 
-      class Method < T::Enum
+      class Method
+        include ::Crystalline::Enum
         enums do
           CONNECT = new('connect')
           STABLECOIN = new('stablecoin')
           PAYPAL = new('paypal')
           TREMENDOUS = new('tremendous')
+          WIRE = new('wire')
         end
+        open!
       end
     end
   end

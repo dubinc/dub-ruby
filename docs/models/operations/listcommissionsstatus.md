@@ -8,6 +8,9 @@ The current status of the commission.
 require "dub"
 
 value = ListCommissionsStatus::PENDING
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = ListCommissionsStatus.deserialize("custom_value")
 ```
 
 

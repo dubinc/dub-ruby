@@ -8,7 +8,8 @@ module OpenApiSDK
   module Models
     module Shared
       # ProgramApplicationCreatedEventStatus - The status of the partner's enrollment in the program.
-      class ProgramApplicationCreatedEventStatus < T::Enum
+      class ProgramApplicationCreatedEventStatus
+        include ::Crystalline::Enum
         enums do
           PENDING = new('pending')
           APPROVED = new('approved')
@@ -19,6 +20,7 @@ module OpenApiSDK
           BANNED = new('banned')
           ARCHIVED = new('archived')
         end
+        open!
       end
     end
   end

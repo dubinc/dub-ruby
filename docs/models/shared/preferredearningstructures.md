@@ -6,6 +6,9 @@
 require "dub"
 
 value = PreferredEarningStructures::REVENUE_SHARE
+
+# Open enum: use .deserialize() to create instances from custom string values
+custom = PreferredEarningStructures.deserialize("custom_value")
 ```
 
 
