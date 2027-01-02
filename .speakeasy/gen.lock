@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: 5a2dd83e-da98-455b-8ef9-0100a914efdf
 management:
-  docChecksum: 6cec82e91fb3ee70581f7ba5c6d414f2
+  docChecksum: addc58e53872b58854bdaee3f054ec5e
   docVersion: 0.0.1
   speakeasyVersion: 1.814.8
   generationVersion: 2.973.9
-  releaseVersion: 0.14.0
-  configChecksum: 3415feccb4359f1c0281c913f083b920
+  releaseVersion: 0.14.1
+  configChecksum: 21525e62e9ef41404cbbd07d93048c63
   repoURL: https://github.com/dubinc/dub-ruby.git
   installationURL: https://github.com/dubinc/dub-ruby
   published: true
 persistentEdits:
-  generation_id: 15b05983-7fb4-44b3-a8a1-81adac079cef
-  pristine_commit_hash: e1970eb65c4c4be5a91859e566f3c1b2b7490ed4
-  pristine_tree_hash: 57b6791a8c8e9a4d1efb3ae47f2af7a378d3321d
+  generation_id: 414e75bb-0979-45c2-a6a9-7d4f3cfc04e0
+  pristine_commit_hash: f60820994e35d3ae92cd7812aef8e919ad97c029
+  pristine_tree_hash: 15b3d7ca5f7e47ab923e1090234c628cd0a0f200
 features:
   ruby:
     constsAndDefaults: 0.1.4
@@ -51,8 +51,8 @@ trackedFiles:
     pristine_git_object: b0ea40558f3ca80dcf7d30b159d34a1e5ab33440
   Gemfile.lock:
     id: 21fb5836b499
-    last_write_checksum: sha1:e93cbf3fbc11fffb7a1649f6e48276819f13bee5
-    pristine_git_object: 295e65060706820a96046179faa811a9ff5129ea
+    last_write_checksum: sha1:2bc3ee8d616ae03bef37103d6d2c6d33cdaba1fa
+    pristine_git_object: 477dadee71cd77beea504da6f8842cba64feeb72
   Rakefile:
     id: 44b7fa1ba503
     last_write_checksum: sha1:c572639efdae8c7b24141ee5c02d8f009e101ed8
@@ -1223,8 +1223,8 @@ trackedFiles:
     pristine_git_object: 838d6e3b33cfeb5a0b0f65b522f654dfcc5ac000
   docs/models/operations/tracksaleresponsebody.md:
     id: 1b0119eddf5d
-    last_write_checksum: sha1:9c20cd2ef9e5ae78c324b44fe7949951af1c5f0b
-    pristine_git_object: 4f6091f22f2142bd6346ed81cb7141b51e375e5c
+    last_write_checksum: sha1:b904b8fc6987bd9a1ca4c772fd9dbe3af5524830
+    pristine_git_object: fa454fae8253cced7015784774975d3b9eb82d31
   docs/models/operations/tracksalesale.md:
     id: df093b55a04a
     last_write_checksum: sha1:6a8e6788fd86cfcd45993797617cd31656b0d3ac
@@ -2011,8 +2011,8 @@ trackedFiles:
     pristine_git_object: ce52788b0d03eaf00d0f4325a08a5fab162e0360
   dub.gemspec:
     id: 6a9f7d6677d8
-    last_write_checksum: sha1:bc0f953e5781e401f0a482d20839583cde4e8ad3
-    pristine_git_object: 98d18f8ebf2cd0190fd4b8e8c77d75092b8cec97
+    last_write_checksum: sha1:619be935c0ca14cda5e154adeb63c21985f6107f
+    pristine_git_object: a1893f2dfcfd178a4be84fe858803c21a345f0a1
   lib/crystalline.rb:
     id: eca767cf937a
     last_write_checksum: sha1:b6ec0a2833f58ba9a6f07c9637fdca05e59006d3
@@ -4431,8 +4431,8 @@ trackedFiles:
     pristine_git_object: cb69029e7c5e9c9ffe77eb60865a9b62b47bbbcb
   lib/open_api_sdk/models/operations/tracksale_responsebody.rb:
     id: 469354c75a57
-    last_write_checksum: sha1:b2635baacc06211e8b942b62eec7a861dfc8f944
-    pristine_git_object: 2d84fec503951791a0e5901a4bef715b0b90c03c
+    last_write_checksum: sha1:2d8d6fa74b927b48e21e81e9eddc886be72b07fe
+    pristine_git_object: 03f8d099988f01a464df034c3abf5f67a4bdeefc
   lib/open_api_sdk/models/operations/tracksale_responsebody.rbi:
     id: 20cb61a4bbbd
     last_write_checksum: sha1:bbd609c7e2fd083d93e0d12d5660bd01b0bde379
@@ -5903,8 +5903,8 @@ trackedFiles:
     pristine_git_object: c9bbf6718932f4bd86822008e61cc6ce147ac975
   lib/open_api_sdk/sdkconfiguration.rb:
     id: f4510466a9d9
-    last_write_checksum: sha1:5deb9ac66dd9aeb15b27faafbd9cd5b009d3b8f2
-    pristine_git_object: 6a117cf9f79452d2eea8459983bc9eb3b457c699
+    last_write_checksum: sha1:0fda063138344ba50469fd2683aefe3ad7c5b78c
+    pristine_git_object: 84558edf03498744f5091149e6d742fc1e88eac4
   lib/open_api_sdk/sdkconfiguration.rbi:
     id: c1e574df15f1
     last_write_checksum: sha1:0b796b05d0d50a43f6b7d3a53ca4a6939701305b
@@ -7888,13 +7888,6 @@ examples:
           application/json: {"error": {"code": "internal_server_error", "message": "The requested resource was not found.", "doc_url": "https://dub.co/docs/api-reference/errors#internal-server-error"}}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Ruby SDK Changes:
-  * `dub.partners.list()`:  `response.[].default_payout_method.enum(wire)` **Added** (Breaking ⚠️)
-  * `dub.partners.create()`:  `response.default_payout_method.enum(wire)` **Added** (Breaking ⚠️)
-  * `dub.program_applications.list()`:  `response.[].partner.default_payout_method.enum(wire)` **Added** (Breaking ⚠️)
-  * `dub.payouts.list()`:  `response.[]` **Changed** (Breaking ⚠️)
-  * `dub.qr_codes.get()`: **Removed** (Breaking ⚠️)
 generatedFiles:
   - .gitattributes
   - .rubocop.yml

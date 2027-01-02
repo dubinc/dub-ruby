@@ -88,9 +88,9 @@ module OpenApiSDK
       end
       @language = 'ruby'
       @openapi_doc_version = '0.0.1'
-      @sdk_version = '0.14.0'
+      @sdk_version = '0.14.1'
       @gen_version = '2.973.9'
-      @user_agent = 'speakeasy-sdk/ruby 0.14.0 2.973.9 0.0.1 dub'
+      @user_agent = 'speakeasy-sdk/ruby 0.14.1 2.973.9 0.0.1 dub'
     end
 
     sig { returns([::String, T::Hash[::Symbol, ::String]]) }
