@@ -7,7 +7,7 @@
 module OpenApiSDK
   module Models
     module Operations
-      # A sale was tracked.
+      # A sale was tracked. `customer` and `sale` can be `null` when an invoice ID or idempotency key is repeated.
       class TrackSaleResponseBody
         extend T::Sig
         include Crystalline::MetadataFields
